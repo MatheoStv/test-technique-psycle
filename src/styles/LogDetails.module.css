@@ -1,0 +1,107 @@
+/* Conteneur pour aligner barres et labels en colonne */
+.barsAndLabels {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  flex: 1;
+  height: 100%;
+}
+/* Labels sous les barres du graphique */
+.barLabels {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  margin-top: 8px;
+  font-size: 12px;
+  color: #000;
+  padding-left: 0;
+  padding-right: 0;
+}
+.wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 40px;
+  animation: fadeIn 0.3s ease;
+}
+
+.title { font-size: 11px; font-weight: 800; margin-bottom: 20px; text-transform: uppercase; color: #000; }
+
+.chartContainer {
+  display: flex;
+  height: 200px;
+  gap: 15px;
+  border-left: 1px dashed #e2e8f0;
+  padding-bottom: 20px;
+}
+
+.yAxis {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-size: 10px;
+  color: #94a3b8;
+  padding-right: 10px;
+}
+
+.barsArea {
+  display: flex;
+  align-items: flex-end;
+  gap: 20px;
+  flex: 1;
+  border-bottom: 1px dashed #e2e8f0;
+  color: #000;
+  height: 100%;
+}
+
+.barGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  width: 40px;
+  height: 100%;
+}
+
+.barFillBlue { width: 100%; background: #c7d2fe; border: 2px solid #6366f1; border-radius: 2px 2px 0 0; }
+.barFillGrey { width: 100%; background: #e2e8f0; border: 1px solid #cbd5e1; border-radius: 2px 2px 0 0; }
+.matrixGrid { display: flex; flex-direction: column; align-items: center; }
+.matrixHeader { display: flex; gap: 40px; margin-left: 40px; margin-bottom: 10px; }
+.badgeBlue { background: #6366f1; color: white; padding: 2px 10px; border-radius: 4px; font-size: 10px; }
+.badgeOrange { background: #ffedd5; color: #9a3412; padding: 2px 10px; border-radius: 4px; font-size: 10px; }
+
+.matrixBody { display: flex; align-items: center; }
+.cells { 
+  display: grid; 
+  grid-template-columns: 100px 100px; 
+  border: 1px solid #e2e8f0;
+  color: #000;
+}
+.cell { 
+  padding: 30px; 
+  font-size: 24px; 
+  border: 1px solid #e2e8f0; 
+  text-align: center;
+}
+
+.recomList { font-size: 12px; line-height: 1.6; padding-left: 15px;color: #000; }
+.recomList li { margin-bottom: 20px; }
+
+.verticalText {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  color: #000;
+  font-size: 12px;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.matrixFooter {
+  color: #000;
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: translateY(0); } }

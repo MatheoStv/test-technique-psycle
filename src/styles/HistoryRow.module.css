@@ -1,0 +1,38 @@
+.row {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  margin-bottom: 8px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.active {
+  border-color: #597DFD;
+  background-color: #f8faff;
+}
+
+.leftSection {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.id {
+    color: #000;
+    font-size: 15px;
+}
+
+.percent {
+    font-size: 15px;
+    color: #000;
+}
+
+.date {
+  font-size: 11px;
+  color: #94a3b8;
+}

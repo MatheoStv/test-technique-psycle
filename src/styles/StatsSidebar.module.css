@@ -1,0 +1,33 @@
+.sidebar {
+  height: 100vh;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; 
+  background-color: #f8fafc;
+  border-left: 1px solid #e2e8f0;
+}
+
+.labelTitle {
+  font-size: 10px;
+  font-weight: 900;
+  color: #94a3b8;
+  margin-bottom: 15px;
+}
+
+.mainTitle {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #1e293b;
+}
+
+.statsGrid {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.historySection {
+  margin-top: 20px;
+}
